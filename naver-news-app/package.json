@@ -1,0 +1,10 @@
+{
+  "name": "incheon-fire-news",
+  "version": "1.0.0",
+  "description": "인천소방 실시간 뉴스 리더",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  }
+}
